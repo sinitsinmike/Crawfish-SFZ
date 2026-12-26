@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Osiris Piano",
+    "icon": "piano",
+    "folder": "Osiris Piano",
+    "entry": "Programs/01-natural.sfz",
+    "asset": "osiris-v1.0.1/Osiris-Piano.zip",
+    "size": 490168251,
+    "sha256": "c8ebadf2da67c68b65c82b233e3d4f535a2079ade094282d16d2ef93b62988f6"
+  },
+  {
+    "name": "Violin Vibrato",
+    "icon": "violin",
+    "folder": "VSCO-2 Violin Vibrato",
+    "entry": "SViolinVib.sfz",
+    "asset": "vsco-v1.0.0/VSCO-2-SViolinVib.zip",
+    "size": 74372605,
+    "sha256": "dd7541f70d497c91fe2080e9ec119385d87647fde47c5f6b13dba64c044270eb"
+  },
+  {
+    "name": "Flute Vibrato",
+    "icon": "flute",
+    "folder": "VSCO-2 Flute Vibrato",
+    "entry": "FluteSusVib.sfz",
+    "asset": "vsco-v1.0.0/VSCO-2-FluteSusVib.zip",
+    "size": 25179106,
+    "sha256": "a1a8b2f210f1802be072231ef33ba4d1f612298f77d3046c694b77227077c4ed"
+  },
+  {
+    "name": "Glockenspiel",
+    "icon": "bells",
+    "folder": "VSCO-2 Glockenspiel",
+    "entry": "Glockenspiel.sfz",
+    "asset": "vsco-v1.0.0/VSCO-2-Glockenspiel.zip",
+    "size": 6385461,
+    "sha256": "c3858d3d3cdf7283b704b9f1ba773cada623a4b9af6c43d0d83f9e7b3a264167"
+  }
+]

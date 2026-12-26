@@ -1,0 +1,25 @@
+name: Publish VSCO instruments
+on:
+  push:
+    tags: ['vsco-v1.0.0']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            SFZ/Instruments/VSCO-2/Strings/Solo Violin/Arco Vib
+            SFZ/Instruments/VSCO-2/Woodwinds/Flute/susvib
+            SFZ/Instruments/VSCO-2/Percussion/Glock
+      - run: |
+          python3 .github/package.py
+          git diff --exit-code -- catalog.json
+          for f in VSCO-*.zip; do unzip -tq "$f"; done
+          gh release create "$GITHUB_REF_NAME" VSCO-*.zip --verify-tag --title "VSCO-2 • Individual SFZ instruments" --notes "Extract each ZIP separately. Includes the SFZ patch, all referenced samples and CC0 license."
+        env:
+          GH_TOKEN: ${{ github.token }}
