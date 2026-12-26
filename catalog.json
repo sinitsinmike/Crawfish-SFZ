@@ -34,5 +34,653 @@
     "asset": "vsco-v1.0.0/VSCO-2-Glockenspiel.zip",
     "size": 6385461,
     "sha256": "c3858d3d3cdf7283b704b9f1ba773cada623a4b9af6c43d0d83f9e7b3a264167"
+  },
+  {
+    "name": "Bassoon Staccato",
+    "icon": "flute",
+    "folder": "VSCO-2 Bassoon Staccato",
+    "entry": "BassoonStac.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-BassoonStac.zip",
+    "size": 5738513,
+    "sha256": "4b55bbe1c811b9b7d2b90c4109a11b7bb7283d3c6c8172261aa581b54931435f"
+  },
+  {
+    "name": "Bassoon Sustain",
+    "icon": "flute",
+    "folder": "VSCO-2 Bassoon Sustain",
+    "entry": "BassoonSus.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-BassoonSus.zip",
+    "size": 35225595,
+    "sha256": "b1e88c8725a17065cc7258e371a0e1a6d367dfa928d50169e31cc1388b1fd7cc"
+  },
+  {
+    "name": "Bassoon Vibrato",
+    "icon": "flute",
+    "folder": "VSCO-2 Bassoon Vibrato",
+    "entry": "BassoonVib.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-BassoonVib.zip",
+    "size": 28443347,
+    "sha256": "d0f6f8170803958291ac3f3c82c5e597ab8632567c809877babeeccdf086fadb"
+  },
+  {
+    "name": "Cellos KS",
+    "icon": "violin",
+    "folder": "VSCO-2 Cellos KS",
+    "entry": "CelloEns-KS.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-CelloEns-KS.zip",
+    "size": 186135571,
+    "sha256": "12c95b865e86f72bc3fa95bdfc807ab4ef4fafb46a984d6c453bf96dd277602f"
+  },
+  {
+    "name": "Cellos Pizz.",
+    "icon": "violin",
+    "folder": "VSCO-2 Cellos Pizz.",
+    "entry": "CelloEnsPizz.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-CelloEnsPizz.zip",
+    "size": 34873046,
+    "sha256": "7c92d5672a42d13de0545e9003493a0ff87c3974f5e099737c12169e9170d606"
+  },
+  {
+    "name": "Cellos Spiccato",
+    "icon": "violin",
+    "folder": "VSCO-2 Cellos Spiccato",
+    "entry": "CelloEnsSpic.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-CelloEnsSpic.zip",
+    "size": 26184305,
+    "sha256": "df822746b95110c1074f4c2d45c51215f825283367f65624f95b3ec79f971706"
+  },
+  {
+    "name": "Cellos Soft Vib.",
+    "icon": "violin",
+    "folder": "VSCO-2 Cellos Soft Vib.",
+    "entry": "CelloEnsSusVib-Quiet.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-CelloEnsSusVib-Quiet.zip",
+    "size": 31973904,
+    "sha256": "71d10dc96142adc8ab01f1135c7e06159995070a6dfc3ac8796d54abe7f363a4"
+  },
+  {
+    "name": "Cellos Vibrato",
+    "icon": "violin",
+    "folder": "VSCO-2 Cellos Vibrato",
+    "entry": "CelloEnsSusVib.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-CelloEnsSusVib.zip",
+    "size": 72600564,
+    "sha256": "609022db759420dfd42afca1d653acb5a8708d46d0b509da992ad3532f7e0a0b"
+  },
+  {
+    "name": "Cellos Tremolo",
+    "icon": "violin",
+    "folder": "VSCO-2 Cellos Tremolo",
+    "entry": "CelloEnsTrem.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-CelloEnsTrem.zip",
+    "size": 52500836,
+    "sha256": "f563a1bdd2e31d8e7230604edf5c616abb13f5c48a17a1077db0f5c741792514"
+  },
+  {
+    "name": "Clarinet KS",
+    "icon": "flute",
+    "folder": "VSCO-2 Clarinet KS",
+    "entry": "Clarinet-KS.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-Clarinet-KS.zip",
+    "size": 66092921,
+    "sha256": "f5c53c20fe3de2b2f7927c25d29a88663d53c4e0e74fda1fb9abb8e9167cda0e"
+  },
+  {
+    "name": "Clarinet Staccato",
+    "icon": "flute",
+    "folder": "VSCO-2 Clarinet Staccato",
+    "entry": "ClarinetStac.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ClarinetStac.zip",
+    "size": 6733956,
+    "sha256": "efb545b9b3afc0b6233a2a64d7fff70b31c0395b58d822bb7d794b21e6d0f623"
+  },
+  {
+    "name": "Clarinet Sustain",
+    "icon": "flute",
+    "folder": "VSCO-2 Clarinet Sustain",
+    "entry": "ClarinetSus.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ClarinetSus.zip",
+    "size": 59367272,
+    "sha256": "608d743e00f048425ab1e3e336f5fd01f9839b34cade3e9d2455387131a90e16"
+  },
+  {
+    "name": "Contrabass KS",
+    "icon": "violin",
+    "folder": "VSCO-2 Contrabass KS",
+    "entry": "Contrabass-KS.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-Contrabass-KS.zip",
+    "size": 155886533,
+    "sha256": "5238244c6670b5711282ee8d739b9b78e9a7ad043a74dfe159d2bdd986c84ea9"
+  },
+  {
+    "name": "Contrabass Pizz.",
+    "icon": "violin",
+    "folder": "VSCO-2 Contrabass Pizz.",
+    "entry": "ContrabassPizz.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ContrabassPizz.zip",
+    "size": 20821731,
+    "sha256": "d8db8fef4820b608dbf2fd57881342a495bdb7f4ee09a94859c3cc1b3a9a4cef"
+  },
+  {
+    "name": "Contrabass Spiccato",
+    "icon": "violin",
+    "folder": "VSCO-2 Contrabass Spiccato",
+    "entry": "ContrabassSpic.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ContrabassSpic.zip",
+    "size": 12988983,
+    "sha256": "5d8d9fa3e48d731e79df3024763ec4c924d3ab4ef858cd9d724feb007475299d"
+  },
+  {
+    "name": "Contrabass Non-vib.",
+    "icon": "violin",
+    "folder": "VSCO-2 Contrabass Non-vib.",
+    "entry": "ContrabassSusNV.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ContrabassSusNV.zip",
+    "size": 52811059,
+    "sha256": "c215bd0e03504a5b8b5b78f2413fc4b5a22132e8c81d1b5cae34b9c46be163a4"
+  },
+  {
+    "name": "Contrabass Soft Vib.",
+    "icon": "violin",
+    "folder": "VSCO-2 Contrabass Soft Vib.",
+    "entry": "ContrabassSusVB-Quiet.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ContrabassSusVB-Quiet.zip",
+    "size": 21877016,
+    "sha256": "0a5d2e99118cc3901a4f0fb573ea1861afc118327ddd5b50901472983adc7eeb"
+  },
+  {
+    "name": "Contrabass Vibrato",
+    "icon": "violin",
+    "folder": "VSCO-2 Contrabass Vibrato",
+    "entry": "ContrabassSusVB.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ContrabassSusVB.zip",
+    "size": 47974566,
+    "sha256": "32d6ab32b6bdf504dad63000b4bfe205a6dbada8bf1b0df3cfc52ac681b580ff"
+  },
+  {
+    "name": "Contrabass Tremolo",
+    "icon": "violin",
+    "folder": "VSCO-2 Contrabass Tremolo",
+    "entry": "ContrabassTrem.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ContrabassTrem.zip",
+    "size": 21320806,
+    "sha256": "a66deb1c21d96141273addf755911a2cc689bd3e2cb9cdb42d525e31be7f38c5"
+  },
+  {
+    "name": "French Horn Muted",
+    "icon": "flute",
+    "folder": "VSCO-2 French Horn Muted",
+    "entry": "FHornMute.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-FHornMute.zip",
+    "size": 20293202,
+    "sha256": "b7860121e0197597cb68074cec6884f6d252d0aab53cd37924bf0e95a31dda49"
+  },
+  {
+    "name": "French Horn Staccato",
+    "icon": "flute",
+    "folder": "VSCO-2 French Horn Staccato",
+    "entry": "FHornStac.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-FHornStac.zip",
+    "size": 13218202,
+    "sha256": "4e5a964a7b6204e9aaa1b1779791ed30676154158cb44abd2913cdca751018e9"
+  },
+  {
+    "name": "French Horn Sustain",
+    "icon": "flute",
+    "folder": "VSCO-2 French Horn Sustain",
+    "entry": "FHornSus.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-FHornSus.zip",
+    "size": 50649167,
+    "sha256": "f73e9c3c3ca701e37d6a75b061f5a7c9fbc655d63e7161cd84986a8e7cde7044"
+  },
+  {
+    "name": "Flute KS",
+    "icon": "flute",
+    "folder": "VSCO-2 Flute KS",
+    "entry": "Flute-KS.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-Flute-KS.zip",
+    "size": 120514425,
+    "sha256": "d2052f03d97ffbc598ba164b8e008852400579a71e026065fa172817cbdb4794"
+  },
+  {
+    "name": "Flute Expressive",
+    "icon": "flute",
+    "folder": "VSCO-2 Flute Expressive",
+    "entry": "FluteExpVib.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-FluteExpVib.zip",
+    "size": 36170385,
+    "sha256": "f199b031556d0633e6f4020401c130e691a9b9f412aec9b2f68e8480ce56d65a"
+  },
+  {
+    "name": "Flute Staccato",
+    "icon": "flute",
+    "folder": "VSCO-2 Flute Staccato",
+    "entry": "FluteStac.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-FluteStac.zip",
+    "size": 10173665,
+    "sha256": "9b3791ab994fa8d3422608478a2bda2ec6d9d8663cfbd61b7b8b342a38334257"
+  },
+  {
+    "name": "Flute Non-vib.",
+    "icon": "flute",
+    "folder": "VSCO-2 Flute Non-vib.",
+    "entry": "FluteSusNV.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-FluteSusNV.zip",
+    "size": 49014293,
+    "sha256": "310cf0e146618e6331f2bebfdd8138fad5d902d719792445fe5ff5c5f2c9eff5"
+  },
+  {
+    "name": "GM Percussion",
+    "icon": "bells",
+    "folder": "VSCO-2 GM Percussion",
+    "entry": "GM-StylePerc.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-GM-StylePerc.zip",
+    "size": 154746806,
+    "sha256": "294be7df606bf64fab1a90df20e0932a236818eba0201da67849493a2a1d3760"
+  },
+  {
+    "name": "Harp",
+    "icon": "violin",
+    "folder": "VSCO-2 Harp",
+    "entry": "Harp.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-Harp.zip",
+    "size": 35325890,
+    "sha256": "e967d1985f977b384948a248c0d34492faada77439ae9a9cdae358a763b58d17"
+  },
+  {
+    "name": "Marimba",
+    "icon": "bells",
+    "folder": "VSCO-2 Marimba",
+    "entry": "Marimba.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-Marimba.zip",
+    "size": 11784915,
+    "sha256": "7784cd48fc2c43d737ca1e188e061ece1fe990f1405a94460c3efc4b58a4c637"
+  },
+  {
+    "name": "Oboe Staccato",
+    "icon": "flute",
+    "folder": "VSCO-2 Oboe Staccato",
+    "entry": "OboeStac.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-OboeStac.zip",
+    "size": 7104643,
+    "sha256": "10f1183e8e4650fb5221877c763132ee7d462ed7e00db87b5c7490f87d4ff366"
+  },
+  {
+    "name": "Oboe Non-vib.",
+    "icon": "flute",
+    "folder": "VSCO-2 Oboe Non-vib.",
+    "entry": "OboeSusNV.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-OboeSusNV.zip",
+    "size": 34870872,
+    "sha256": "f0da24a642b4c80d2ba5a8458e092c6f3bbaf3e22ef7b810e7d0a21907d82910"
+  },
+  {
+    "name": "Oboe Vibrato",
+    "icon": "flute",
+    "folder": "VSCO-2 Oboe Vibrato",
+    "entry": "OboeSusVib.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-OboeSusVib.zip",
+    "size": 24035827,
+    "sha256": "54a59f212b0fe7c9833a635b325d9f2d2a1646f92dc79b8b892e687781249e91"
+  },
+  {
+    "name": "Organ Loud",
+    "icon": "piano",
+    "folder": "VSCO-2 Organ Loud",
+    "entry": "OrganLoud.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-OrganLoud.zip",
+    "size": 45504247,
+    "sha256": "3ebbffc31b682de11d391d21e28d1c9844961577a9d08e428b94ca6dcfa1a5f0"
+  },
+  {
+    "name": "Organ Loud Pedal",
+    "icon": "piano",
+    "folder": "VSCO-2 Organ Loud Pedal",
+    "entry": "OrganLoudPedal.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-OrganLoudPedal.zip",
+    "size": 24880834,
+    "sha256": "7b39a170236b03a24d736d962038005e46cdc99e20de8d9e3bbc8d58d842c50f"
+  },
+  {
+    "name": "Organ Soft",
+    "icon": "piano",
+    "folder": "VSCO-2 Organ Soft",
+    "entry": "OrganQuiet.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-OrganQuiet.zip",
+    "size": 44881261,
+    "sha256": "0b824e235c175469d3d88f86f794dbbac6c0d5ba6458a49c284545b0aa9623e6"
+  },
+  {
+    "name": "Organ Soft Pedal",
+    "icon": "piano",
+    "folder": "VSCO-2 Organ Soft Pedal",
+    "entry": "OrganQuietPedal.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-OrganQuietPedal.zip",
+    "size": 23302159,
+    "sha256": "5ead53f5f4b8b466f070a73b4c65203db03cf199fb9d7e3d40549a902519e6e7"
+  },
+  {
+    "name": "Piccolo Staccato",
+    "icon": "flute",
+    "folder": "VSCO-2 Piccolo Staccato",
+    "entry": "PiccoloStac.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-PiccoloStac.zip",
+    "size": 619270,
+    "sha256": "cc99e18aeb34efb8573906c9af81339cd228c5e5cc509908ac0d571bc8e50a21"
+  },
+  {
+    "name": "Piccolo Sustain",
+    "icon": "flute",
+    "folder": "VSCO-2 Piccolo Sustain",
+    "entry": "PiccoloSus.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-PiccoloSus.zip",
+    "size": 11875231,
+    "sha256": "ddf5b82fe12b78be61d776ced579feda11c67e8318528ae538cae866560f6612"
+  },
+  {
+    "name": "Solo Violin KS",
+    "icon": "violin",
+    "folder": "VSCO-2 Solo Violin KS",
+    "entry": "SViolin-KS.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-SViolin-KS.zip",
+    "size": 135528290,
+    "sha256": "6435474582f37e4555af3af3b0396f7097bb48cb53908e65e19a7b51c0476bea"
+  },
+  {
+    "name": "Solo Violin Pizz.",
+    "icon": "violin",
+    "folder": "VSCO-2 Solo Violin Pizz.",
+    "entry": "SViolinPizz.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-SViolinPizz.zip",
+    "size": 13740052,
+    "sha256": "449d89f7723c830778c033a8298b22d07fc2dd78177b463b7f57c5ac58f406d4"
+  },
+  {
+    "name": "Solo Violin Spiccato",
+    "icon": "violin",
+    "folder": "VSCO-2 Solo Violin Spiccato",
+    "entry": "SViolinSpic.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-SViolinSpic.zip",
+    "size": 13462399,
+    "sha256": "678920ec4a3bd3b041cd73e087ed9b944b9e1158cbbd36a3da960fb24b153dbf"
+  },
+  {
+    "name": "Solo Violin Tremolo",
+    "icon": "violin",
+    "folder": "VSCO-2 Solo Violin Tremolo",
+    "entry": "SViolinTrem.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-SViolinTrem.zip",
+    "size": 33976261,
+    "sha256": "45c5febc8c7007733c6a71f123c1884e47df8dbb5ffa3c00ad4f2f13e92771e7"
+  },
+  {
+    "name": "Solo Violin Soft Vib.",
+    "icon": "violin",
+    "folder": "VSCO-2 Solo Violin Soft Vib.",
+    "entry": "SViolinVib-Quiet.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-SViolinVib-Quiet.zip",
+    "size": 38970079,
+    "sha256": "67d07da13dbed302c39243cad26648f8988f6b56213e9049a1bf98e3860f8fa3"
+  },
+  {
+    "name": "Timpani",
+    "icon": "bells",
+    "folder": "VSCO-2 Timpani",
+    "entry": "Timpani.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-Timpani.zip",
+    "size": 36040830,
+    "sha256": "f0e76479085cd76d0aaf8e802b1cdd9e450bdaf015a18ce2881cc5acf35e616a"
+  },
+  {
+    "name": "Timpani Rolls",
+    "icon": "bells",
+    "folder": "VSCO-2 Timpani Rolls",
+    "entry": "TimpaniRolls.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TimpaniRolls.zip",
+    "size": 39213137,
+    "sha256": "c9603caed35ca1036af6d3f6225aed4ac6703eddd4121b835bd9051327ade232"
+  },
+  {
+    "name": "Trombone Staccato",
+    "icon": "flute",
+    "folder": "VSCO-2 Trombone Staccato",
+    "entry": "TromboneStac.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TromboneStac.zip",
+    "size": 13148670,
+    "sha256": "f98ad69e0a4ba48bff6ef2bf193294db506884ca8029fd3d408fda71bb46f43c"
+  },
+  {
+    "name": "Trombone Sustain",
+    "icon": "flute",
+    "folder": "VSCO-2 Trombone Sustain",
+    "entry": "TromboneSus.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TromboneSus.zip",
+    "size": 60158221,
+    "sha256": "131a01f4e83a5b109a6cb7edf739a4e10c603015d6de215f409a61a731912411"
+  },
+  {
+    "name": "Trombone Vibrato",
+    "icon": "flute",
+    "folder": "VSCO-2 Trombone Vibrato",
+    "entry": "TromboneVib.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TromboneVib.zip",
+    "size": 12045447,
+    "sha256": "2202ff88826cb5a667d2a6fd5aa7114ea2695b8529db7df69242dd0926f49e55"
+  },
+  {
+    "name": "Trumpet Harmon",
+    "icon": "flute",
+    "folder": "VSCO-2 Trumpet Harmon",
+    "entry": "TrumpetHarmonMuteSus.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TrumpetHarmonMuteSus.zip",
+    "size": 18510315,
+    "sha256": "618cdebbc89eb213b788e164a62f99fb148d633717a7c05f56fa18b7131e8e62"
+  },
+  {
+    "name": "Trumpet Staccato",
+    "icon": "flute",
+    "folder": "VSCO-2 Trumpet Staccato",
+    "entry": "TrumpetStac.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TrumpetStac.zip",
+    "size": 14664901,
+    "sha256": "231329af0236ae0baeb8b9512419e39bec3e6f2df09ce4d14dfdcf991c45b588"
+  },
+  {
+    "name": "Trumpet Straight Mute",
+    "icon": "flute",
+    "folder": "VSCO-2 Trumpet Straight Mute",
+    "entry": "TrumpetStraightMuteSus.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TrumpetStraightMuteSus.zip",
+    "size": 24462435,
+    "sha256": "d4d00fb548247ac3ebfd60772ca00cf28b18aa9741c7bd6191c34fe08efacbc9"
+  },
+  {
+    "name": "Trumpet Sustain",
+    "icon": "flute",
+    "folder": "VSCO-2 Trumpet Sustain",
+    "entry": "TrumpetSus.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TrumpetSus.zip",
+    "size": 40557667,
+    "sha256": "4912c19967b45a9b116d278ad3f8b46355fae7ee0eedffdd6b4839d7327dcdc4"
+  },
+  {
+    "name": "Trumpet Vibrato",
+    "icon": "flute",
+    "folder": "VSCO-2 Trumpet Vibrato",
+    "entry": "TrumpetSusVib.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TrumpetSusVib.zip",
+    "size": 21606247,
+    "sha256": "a7e4f9e80d18b8df64822fffcacf47b8331b6aa255a937b7904bbb280ba1e113"
+  },
+  {
+    "name": "Tuba KS",
+    "icon": "flute",
+    "folder": "VSCO-2 Tuba KS",
+    "entry": "Tuba-KS.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-Tuba-KS.zip",
+    "size": 40610763,
+    "sha256": "0f9b8c583e9ebf1e3f1887458a42c621c9a2ed7fa14c7b638f72d25fc8c8b68e"
+  },
+  {
+    "name": "Tuba Staccato",
+    "icon": "flute",
+    "folder": "VSCO-2 Tuba Staccato",
+    "entry": "TubaStac.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TubaStac.zip",
+    "size": 9364326,
+    "sha256": "28b89cb8fc31d6e310bedcf6812333baa1827ffd54a9212d1b55054e6f558844"
+  },
+  {
+    "name": "Tuba Sustain",
+    "icon": "flute",
+    "folder": "VSCO-2 Tuba Sustain",
+    "entry": "TubaSus.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TubaSus.zip",
+    "size": 31254362,
+    "sha256": "fd90dc90c93f3b2655504cf7b87c14835207fe1c13b54e3e5e06918889a0fc53"
+  },
+  {
+    "name": "Tubular Bells",
+    "icon": "bells",
+    "folder": "VSCO-2 Tubular Bells",
+    "entry": "TubularBells.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-TubularBells.zip",
+    "size": 16035790,
+    "sha256": "0109ae6e74392b7efcce532cf0a194569c005a9e671ac3b38d9f212f7eeb53f3"
+  },
+  {
+    "name": "Upright Piano",
+    "icon": "piano",
+    "folder": "VSCO-2 Upright Piano",
+    "entry": "UprightPiano.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-UprightPiano.zip",
+    "size": 253665555,
+    "sha256": "410273915762f417e5632e8d75759df022b3b5532fc3deb4e584b28927ec9abb"
+  },
+  {
+    "name": "VS Upright 1",
+    "icon": "piano",
+    "folder": "VSCO-2 VS Upright 1",
+    "entry": "VSUpright1.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-VSUpright1.zip",
+    "size": 155104214,
+    "sha256": "39ac0f10e1f3e57b1587cc54856b9edc7b9f1e51cdffb23f8cc08d59a8840bac"
+  },
+  {
+    "name": "Violas KS",
+    "icon": "violin",
+    "folder": "VSCO-2 Violas KS",
+    "entry": "ViolaEns-KS.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolaEns-KS.zip",
+    "size": 143182064,
+    "sha256": "4df5d8b85686a3be96eb408a3e517bc07d825893dc8c2297e2929b0aa961405e"
+  },
+  {
+    "name": "Violas Pizz.",
+    "icon": "violin",
+    "folder": "VSCO-2 Violas Pizz.",
+    "entry": "ViolaEnsPizz.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolaEnsPizz.zip",
+    "size": 15067247,
+    "sha256": "30753cf189a234a4e2c4ca121995d832353abb23dbff84672d034ac74c6979b1"
+  },
+  {
+    "name": "Violas Spiccato",
+    "icon": "violin",
+    "folder": "VSCO-2 Violas Spiccato",
+    "entry": "ViolaEnsSpic.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolaEnsSpic.zip",
+    "size": 10102467,
+    "sha256": "267e44cd9eb8a3ccb6394b21f256317b9b8fb5e73dfe29fe186a3f3f1bd80d77"
+  },
+  {
+    "name": "Violas Soft Vib.",
+    "icon": "violin",
+    "folder": "VSCO-2 Violas Soft Vib.",
+    "entry": "ViolaEnsSusVib-Quiet.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolaEnsSusVib-Quiet.zip",
+    "size": 31333888,
+    "sha256": "43fe76d94f5b83704c140044002badc312e3a4ce9d5da299c240bc4b59e18905"
+  },
+  {
+    "name": "Violas Vibrato",
+    "icon": "violin",
+    "folder": "VSCO-2 Violas Vibrato",
+    "entry": "ViolaEnsSusVib.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolaEnsSusVib.zip",
+    "size": 71719246,
+    "sha256": "8825c56708b328a013d1bd8dfd24ce0ccdbd366a5dce205b2b18913dfaeee045"
+  },
+  {
+    "name": "Violas Tremolo",
+    "icon": "violin",
+    "folder": "VSCO-2 Violas Tremolo",
+    "entry": "ViolaEnsTrem.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolaEnsTrem.zip",
+    "size": 46316168,
+    "sha256": "30384c42109f473662d1aabe6743cba5004a7f74b9cf68be13f1beb1d0adf892"
+  },
+  {
+    "name": "Violins KS",
+    "icon": "violin",
+    "folder": "VSCO-2 Violins KS",
+    "entry": "ViolinEns-KS.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolinEns-KS.zip",
+    "size": 99485490,
+    "sha256": "93fe7f886c6f4bbf4d9bd621bf8963d5127e55cdfcf230a62215f21c541a551e"
+  },
+  {
+    "name": "Violins Pizz.",
+    "icon": "violin",
+    "folder": "VSCO-2 Violins Pizz.",
+    "entry": "ViolinEnsPizz.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolinEnsPizz.zip",
+    "size": 9036128,
+    "sha256": "6cda7a73fec0a2ad457c1c6e8e5eeddb81db4a51a842b5ef94efaf438738529f"
+  },
+  {
+    "name": "Violins Spiccato",
+    "icon": "violin",
+    "folder": "VSCO-2 Violins Spiccato",
+    "entry": "ViolinEnsSpic.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolinEnsSpic.zip",
+    "size": 9288294,
+    "sha256": "b5d71bee8da445a9101763c90afda43de8bb713f2cb8339114c99d6e2a75cbcd"
+  },
+  {
+    "name": "Violins Soft Vib.",
+    "icon": "violin",
+    "folder": "VSCO-2 Violins Soft Vib.",
+    "entry": "ViolinEnsSusVib-Quiet.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolinEnsSusVib-Quiet.zip",
+    "size": 23066765,
+    "sha256": "e8007569b378bb41cb3acadfc5dc93f4acd6485c149800bd7e510996fea83ec5"
+  },
+  {
+    "name": "Violins Vibrato",
+    "icon": "violin",
+    "folder": "VSCO-2 Violins Vibrato",
+    "entry": "ViolinEnsSusVib.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolinEnsSusVib.zip",
+    "size": 45977285,
+    "sha256": "ad584e10bd24d0dce1da3838a9a66b4190bf826b62d2f40e75bde22f64080431"
+  },
+  {
+    "name": "Violins Tremolo",
+    "icon": "violin",
+    "folder": "VSCO-2 Violins Tremolo",
+    "entry": "ViolinEnsTrem.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-ViolinEnsTrem.zip",
+    "size": 35206820,
+    "sha256": "6ab33f4cfaa829de93098eb3c44bf53ab7fa512673aa968663afdf19e56d9f1e"
+  },
+  {
+    "name": "Xylophone",
+    "icon": "bells",
+    "folder": "VSCO-2 Xylophone",
+    "entry": "Xylophone.sfz",
+    "asset": "vsco-v1.1.0/VSCO-2-Xylophone.zip",
+    "size": 4549014,
+    "sha256": "47fbe4b9ac64a9bcc04ca5ec77df04b8b0e70e2eaf5cb3f3b90cae7dca172c5f"
   }
 ]

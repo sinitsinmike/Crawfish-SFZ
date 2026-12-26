@@ -11,3 +11,9 @@ Includes 1,242 FLAC samples. See [CC0](SFZ/Instruments/Osiris%20Piano/license) a
 Each instrument has its own folder under `SFZ/Instruments/` and a separate download.
 
 To publish a new Osiris Piano version, push a tag matching `osiris-v*` from the desired commit. GitHub Actions verifies sample references before publishing.
+
+## VSCO-2 Community Edition
+
+[72 additional patches](https://github.com/sinitsinmike/Crawfish-SFZ/releases/tag/vsco-v1.1.0) · [Violin Vibrato, Flute Vibrato and Glockenspiel](https://github.com/sinitsinmike/Crawfish-SFZ/releases/tag/vsco-v1.0.0)
+
+Select a single ZIP under Assets, extract the folder and open its SFZ. KS means keyswitch. Each package includes its own samples, credits and CC0 license.

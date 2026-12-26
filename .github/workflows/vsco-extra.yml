@@ -1,0 +1,26 @@
+name: Publish remaining VSCO-2 patches
+on:
+  push:
+    tags: ['vsco-v1.1.0']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            SFZ/Instruments/VSCO-2
+      - name: Check all sample paths, ZIPs and catalog digests
+        run: |
+          python3 .github/vsco_extra.py
+          git diff --exit-code -- catalog.json
+          test "$(ls packages/*.zip | wc -l)" -eq 72
+      - name: Publish individual downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" packages/*.zip --verify-tag --title "VSCO-2 • 72 additional SFZ patches" --notes "Download one ZIP per patch. Extract the entire folder and open the SFZ. KS patches include all their keyswitch articulations. Source: Versilian Studios Chamber Orchestra Community Edition, CC0. The three original patches remain available in vsco-v1.0.0."
