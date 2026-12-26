@@ -1,0 +1,602 @@
+<control>
+label_cc64=Sustain Pedal
+label_cc67=Soft Pedal
+label_cc70=Shu
+label_cc73=Ptah
+label_cc93=Horus
+label_cc94=Set
+label_cc100=Mic A
+label_cc101=Mic B
+label_cc102=Mic C
+
+set_cc73=127
+set_cc100=127
+set_cc101=127
+set_cc102=127
+
+<global>
+//To keep voice buildup reasonable with the sustain pedal down
+note_polyphony=1
+
+// Half pedaling
+// Adapted from https://vi-control.net/community/threads/sfz-half-pedaling.116007/#post-4943326
+// Via kinwie's Splendid Grand
+sustain_cc=90 //re-route default sustain pedal to CC90
+ampeg_dynamic=1 //allow envelope to update on CC64 change
+ampeg_release_shape=-6 //set the sustain curve dropoff curvature
+ampeg_releasecc64=15 //make maximum release time 15 seconds
+ampeg_release_curvecc64=11
+
+//Latency and pre-note mechanical noise control
+offset_cc73=1200
+offset_curvecc73=2 //So top of the range is no additional offset, full hammer noise
+ampeg_attack=0.001 //Just a few samples' worth, to avoid potential clicks from low-frequency noise potentially before the note
+
+//Low noise versions, aka Shu off
+//Regular mics, sustain off, soft off
+<master>
+hicc70=63
+hicc67=63
+hicc64=63
+locc100=1
+amplitude_cc100=100
+group=11
+tune_cc94=10
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/uc_mica_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/uc_mica_vl2_map.sfz"
+
+<master>
+hicc70=63
+hicc67=63
+hicc64=63
+locc101=1
+amplitude_cc101=100
+group=12
+tune_cc94=-7
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/uc_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/uc_micb_vl2_map.sfz"
+
+<master>
+hicc70=63
+hicc67=63
+hicc64=63
+locc102=1
+amplitude_cc102=100
+group=13
+tune_cc94=-3
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/uc_micc_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/uc_micc_vl2_map.sfz"
+
+//Regular mics, sustain on, soft off
+<master>
+hicc70=63
+hicc67=63
+locc64=64
+locc100=1
+amplitude_cc100=100
+group=11
+tune_cc94=10
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/uc_sus_mica_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/uc_sus_mica_vl2_map.sfz"
+
+<master>
+hicc70=63
+hicc67=63
+locc64=64
+locc101=1
+amplitude_cc101=100
+group=12
+tune_cc94=-7
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/uc_sus_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/uc_sus_micb_vl2_map.sfz"
+
+<master>
+hicc70=63
+hicc67=63
+locc64=64
+locc102=1
+amplitude_cc102=100
+group=13
+tune_cc94=-3
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/uc_sus_micc_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/uc_sus_micc_vl2_map.sfz"
+
+//Regular mics, sustain off, soft on
+<master>
+hicc70=63
+locc67=64
+hicc64=63
+locc100=1
+amplitude_cc100=100
+group=11
+tune_cc94=10
+<group>
+#include "modules/mappings/uc_mica_vl1_map.sfz"
+
+<master>
+hicc70=63
+locc67=64
+hicc64=63
+locc101=1
+amplitude_cc101=100
+group=12
+tune_cc94=-7
+<group>
+#include "modules/mappings/uc_micb_vl1_map.sfz"
+
+<master>
+hicc70=63
+locc67=64
+hicc64=63
+locc102=1
+amplitude_cc102=100
+group=13
+tune_cc94=-3
+<group>
+#include "modules/mappings/uc_micc_vl1_map.sfz"
+
+//Regular mics, sustain on, soft on
+<master>
+hicc70=63
+locc67=64
+locc64=64
+locc100=1
+amplitude_cc100=100
+group=11
+tune_cc94=10
+<group>
+#include "modules/mappings/uc_sus_mica_vl1_map.sfz"
+
+<master>
+hicc70=63
+locc67=64
+locc64=64
+locc101=1
+amplitude_cc101=100
+group=12
+tune_cc94=-7
+<group>
+#include "modules/mappings/uc_sus_micb_vl1_map.sfz"
+
+<master>
+hicc70=63
+locc67=64
+locc64=64
+locc102=1
+amplitude_cc102=100
+group=13
+tune_cc94=-3
+<group>
+#include "modules/mappings/uc_sus_micc_vl1_map.sfz"
+
+//Transposed versions, also known as Horus
+//Sustain off, soft off
+<master>
+hicc70=63
+locc93=1
+amplitude_cc93=100
+hicc67=63
+hicc64=63
+group=15
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/t3/uc_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/t3/uc_micb_vl2_map.sfz"
+
+<master>
+hicc70=63
+locc93=64
+amplitude_cc93=100
+amplitude_curvecc93=17
+hicc67=63
+hicc64=63
+group=18
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/t6/uc_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/t6/uc_micb_vl2_map.sfz"
+
+//Sustain off, soft on
+<master>
+hicc70=63
+locc93=1
+amplitude_cc93=100
+locc67=64
+hicc64=63
+group=15
+<group>
+#include "modules/mappings/t3/uc_micb_vl1_map.sfz"
+
+<master>
+hicc70=63
+locc93=64
+amplitude_cc93=100
+amplitude_curvecc93=17
+locc67=64
+hicc64=63
+group=18
+<group>
+#include "modules/mappings/t6/uc_micb_vl1_map.sfz"
+
+//Sustain on, soft off
+<master>
+hicc70=63
+locc93=1
+amplitude_cc93=100
+hicc67=63
+locc64=64
+group=15
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/t3/uc_sus_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/t3/uc_sus_micb_vl2_map.sfz"
+
+<master>
+hicc70=63
+locc93=64
+amplitude_cc93=100
+amplitude_curvecc93=17
+hicc67=63
+locc64=64
+group=18
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings/t6/uc_sus_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings/t6/uc_sus_micb_vl2_map.sfz"
+
+//Sustain on, soft on
+<master>
+hicc70=63
+locc93=1
+amplitude_cc93=100
+locc67=64
+locc64=64
+group=15
+<group>
+#include "modules/mappings/t3/uc_sus_micb_vl1_map.sfz"
+
+<master>
+hicc70=63
+locc93=64
+amplitude_cc93=100
+amplitude_curvecc93=17
+locc67=64
+locc64=64
+group=18
+<group>
+#include "modules/mappings/t6/uc_sus_micb_vl1_map.sfz"
+
+//Natural noise versions, aka Shu on
+//Regular mics, sustain off, soft off
+<master>
+locc70=64
+hicc67=63
+hicc64=63
+locc100=1
+amplitude_cc100=100
+group=11
+tune_cc94=10
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/uc_mica_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/uc_mica_vl2_map.sfz"
+
+<master>
+locc70=64
+hicc67=63
+hicc64=63
+locc101=1
+amplitude_cc101=100
+group=12
+tune_cc94=-7
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/uc_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/uc_micb_vl2_map.sfz"
+
+<master>
+locc70=64
+hicc67=63
+hicc64=63
+locc102=1
+amplitude_cc102=100
+group=13
+tune_cc94=-3
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/uc_micc_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/uc_micc_vl2_map.sfz"
+
+//Regular mics, sustain on, soft off
+<master>
+locc70=64
+hicc67=63
+locc64=64
+locc100=1
+amplitude_cc100=100
+group=11
+tune_cc94=10
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/uc_sus_mica_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/uc_sus_mica_vl2_map.sfz"
+
+<master>
+locc70=64
+hicc67=63
+locc64=64
+locc101=1
+amplitude_cc101=100
+group=12
+tune_cc94=-7
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/uc_sus_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/uc_sus_micb_vl2_map.sfz"
+
+<master>
+locc70=64
+hicc67=63
+locc64=64
+locc102=1
+amplitude_cc102=100
+group=13
+tune_cc94=-3
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/uc_sus_micc_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/uc_sus_micc_vl2_map.sfz"
+
+//Regular mics, sustain off, soft on
+<master>
+locc70=64
+locc67=64
+hicc64=63
+locc100=1
+amplitude_cc100=100
+group=11
+tune_cc94=10
+<group>
+#include "modules/mappings-noisy/uc_mica_vl1_map.sfz"
+
+<master>
+locc70=64
+locc67=64
+hicc64=63
+locc101=1
+amplitude_cc101=100
+group=12
+tune_cc94=-7
+<group>
+#include "modules/mappings-noisy/uc_micb_vl1_map.sfz"
+
+<master>
+locc70=64
+locc67=64
+hicc64=63
+locc102=1
+amplitude_cc102=100
+group=13
+tune_cc94=-3
+<group>
+#include "modules/mappings-noisy/uc_micc_vl1_map.sfz"
+
+//Regular mics, sustain on, soft on
+<master>
+locc70=64
+locc67=64
+locc64=64
+locc100=1
+amplitude_cc100=100
+group=11
+tune_cc94=10
+<group>
+#include "modules/mappings-noisy/uc_sus_mica_vl1_map.sfz"
+
+<master>
+locc70=64
+locc67=64
+locc64=64
+locc101=1
+amplitude_cc101=100
+group=12
+tune_cc94=-7
+<group>
+#include "modules/mappings-noisy/uc_sus_micb_vl1_map.sfz"
+
+<master>
+locc70=64
+locc67=64
+locc64=64
+locc102=1
+amplitude_cc102=100
+group=13
+tune_cc94=-3
+<group>
+#include "modules/mappings-noisy/uc_sus_micc_vl1_map.sfz"
+
+//Transposed versions, also known as Horus
+//Sustain off, soft off
+<master>
+locc70=64
+locc93=1
+amplitude_cc93=100
+hicc67=63
+hicc64=63
+group=15
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/t3/uc_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/t3/uc_micb_vl2_map.sfz"
+
+<master>
+locc70=64
+locc93=64
+amplitude_cc93=100
+amplitude_curvecc93=17
+hicc67=63
+hicc64=63
+group=18
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/t6/uc_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/t6/uc_micb_vl2_map.sfz"
+
+//Sustain off, soft on
+<master>
+locc70=64
+locc93=1
+amplitude_cc93=100
+locc67=64
+hicc64=63
+group=15
+<group>
+#include "modules/mappings-noisy/t3/uc_micb_vl1_map.sfz"
+
+<master>
+locc70=64
+locc93=64
+amplitude_cc93=100
+amplitude_curvecc93=17
+locc67=64
+hicc64=63
+group=18
+<group>
+#include "modules/mappings-noisy/t6/uc_micb_vl1_map.sfz"
+
+//Sustain on, soft off
+<master>
+locc70=64
+locc93=1
+amplitude_cc93=100
+hicc67=63
+locc64=64
+group=15
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/t3/uc_sus_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/t3/uc_sus_micb_vl2_map.sfz"
+
+<master>
+locc70=64
+locc93=64
+amplitude_cc93=100
+amplitude_curvecc93=17
+hicc67=63
+locc64=64
+group=18
+<group>
+hivel=63
+amp_velcurve_63=1
+#include "modules/mappings-noisy/t6/uc_sus_micb_vl1_map.sfz"
+<group>
+lovel=64
+#include "modules/mappings-noisy/t6/uc_sus_micb_vl2_map.sfz"
+
+//Sustain on, soft on
+<master>
+locc70=64
+locc93=1
+amplitude_cc93=100
+locc67=64
+locc64=64
+group=15
+<group>
+#include "modules/mappings-noisy/t3/uc_sus_micb_vl1_map.sfz"
+
+<master>
+locc70=64
+locc93=64
+amplitude_cc93=100
+amplitude_curvecc93=17
+locc67=64
+locc64=64
+group=18
+<group>
+#include "modules/mappings-noisy/t6/uc_sus_micb_vl1_map.sfz"
+
+// Curve for half pedal
+<curve>curve_index=11
+v000=0
+v032=0
+v042=.1
+v064=.3
+v072=.4
+v073=1
+v127=1
+
+//Curve for second Horus voice volume
+<curve>
+curve_index=17
+v000=0
+v063=0
+v127=1
