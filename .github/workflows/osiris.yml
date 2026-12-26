@@ -12,6 +12,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Package and verify samples
+        working-directory: SFZ/Instruments/Osiris Piano
         run: |
           python3 - <<'PY'
           from pathlib import Path
@@ -34,6 +35,7 @@ jobs:
                   archive.write(p, 'Osiris Piano/' + str(p))
           PY
           unzip -tq Osiris-Piano.zip
+          mv Osiris-Piano.zip "$GITHUB_WORKSPACE/"
       - name: Publish verified archive
         env:
           GH_TOKEN: ${{ github.token }}
