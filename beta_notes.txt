@@ -1,0 +1,42 @@
+Beta 0.925:
+Set knob shifted 10 pixels to the right.
+
+Beta 0.924:
+Clipping in two samples (well, one sample in noise-reduced and non-reduced versions) fixed.
+
+Beta 0.923:
+CC0 license added.
+Manual updated.
+
+Beta 0.922:
+Release time changed from using C133 to being set per-region, because C133 does not work properly with ampeg_dynamic set (and it is set for sustain pedal purposes).
+Default mic volume is full for all three, as the whole thing's pretty quiet anyway.
+Recolor of info tab picture.
+Manual is now a PDF with pictures. It'll need some updates, though.
+
+Beta 0.921:
+Attack time increased to prevent clicks when Ptah is lower.
+Info tab picture replaced.
+Set changed from fader to knob, to better separate the volume from non-volume controls.
+Shu is now a button instead of two identical buttons located on top of each other. Smallest bugfix ever?
+Draft manual added, as plaintext for now.
+Old version of programs folder removed.
+
+Beta 0.920:
+Range fixed - sounds should now be in the correct octave.
+Samples reedited for more consistent latency.
+Sustain pedal reimplemented as affecting release time, to allow half-pedaling and also correctly handle stepping off the pedal while holding notes (previously notes would get dampened even if the key was still down).
+F#6 and up have no dampers. Actually F#5 if we go by sample names - but hopefully this is correct.
+Ptah (latency/pre-note noise control) added.
+Kebehwet relabeled as Shu, now works backwards - so Shu on is windy airy noise on, Shu off (default) is low noise.
+
+Beta 0.911:
+Somewhat more proper GUI with aligned control text and photos of the actual piano.
+
+Beta 0.910:
+Noise-reduced samples - the original non-reduced version is added as an extra set, which can be selected by turning the Kebehwet button off.
+WAV samples replaced with 16-bit FLAC.
+Set (detune) control added.
+
+Beta 0.900:
+Initial beta, with placeholder GUI.
