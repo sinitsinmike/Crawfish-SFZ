@@ -1,0 +1,43 @@
+name: Publish Osiris Piano
+on:
+  push:
+    tags: ['osiris-v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package and verify samples
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, zipfile
+          roots = ['GUI','Programs','UC','UC-noisy','UC-Sus','UC-Sus-noisy',
+                   'Osiris Piano.bank.xml','OsirisPiano_Manual.pdf','beta_notes.txt','license']
+          files = set()
+          for path in map(Path, roots):
+              assert path.exists(), path
+              files.update(p for p in (path.rglob('*') if path.is_dir() else [path]) if p.is_file())
+          samples = {p for p in files if p.suffix == '.flac'}
+          refs = set()
+          for p in files:
+              if p.parts[0] == 'Programs':
+                  for name in re.findall(r'(?m)^sample=(.*)', p.read_text()):
+                      refs.add((Path('Programs') / name.strip()).resolve().relative_to(Path.cwd()))
+          assert len(samples) >= 1242 and refs == samples, (len(samples), len(refs), refs - samples)
+          with zipfile.ZipFile('Osiris-Piano.zip','w') as archive:
+              for p in sorted(files):
+                  archive.write(p, 'Osiris Piano/' + str(p))
+          PY
+          unzip -tq Osiris-Piano.zip
+      - name: Publish verified archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" Osiris-Piano.zip --verify-tag \
+            --title "Osiris Piano ${GITHUB_REF_NAME#osiris-}" \
+            --notes "Complete SFZ instrument with FLAC samples and CC0 license. Extract Osiris-Piano.zip and open Programs/01-natural.sfz or Programs/02-warm.sfz. Keep all sample folders together."
